@@ -3,13 +3,13 @@ Goal of this project is to enable delta metadata downloads for DNF/PackageKit us
 ## Short-term plan
 
 ### Server side (proof of concept)
-* get the server (free hosting, publicly available)
-* setup cron job
+* [get the server (free hosting, publicly available)](https://github.com/rh-lab-q/zsync/issues/1)
+* [setup cron job](https://github.com/rh-lab-q/zsync/issues/2)
   * to automatically sync changes from Fedora-updates repository
   * store expired files in archive for later research purposes
 
 ### Client side (proof of concept)
-* create passive DNF plugin that will
+* [create passive DNF plugin that will](https://github.com/rh-lab-q/zsync/issues/3)
   * run zsync from client on metadata from our server
   * disable normal fetching of metadata in DNF
 
