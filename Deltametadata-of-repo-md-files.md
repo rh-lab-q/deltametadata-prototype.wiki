@@ -1,4 +1,4 @@
-Goal of this project is to enable delta metadata downloads for DNF/PackageKit users. I.e. to not download whole new metadata files with each change. [Zsync tool](http://zsync.moria.org.uk/) were identified as a stable tool used in production (Ubuntu images). Metadata files on server will contain generated checksums of the files (.zsync files). Client will download just differences of version of metadata he has on the system and the up-to-data files on the server.
+Goal of this project is to enable delta metadata downloads for DNF/PackageKit users. I.e. to not download whole new metadata files with each change. [Zsync tool](http://zsync.moria.org.uk/) were identified as a stable tool used in production (Ubuntu images). Metadata files on server will contain generated checksums of the files (.zsync files). Client will download just differences of metadata he has on the system (no matter how old they are) and the up-to-data files on the server.
 
 ## Short-term plan
 
