@@ -13,7 +13,7 @@ Goal of this project is to enable delta metadata downloads for DNF/PackageKit us
   * run zsync from client on metadata from our server
   * disable normal fetching of metadata in DNF
 
-### Reasearch
+### Research
 * figure out how much bandwidth will be saved on client with day, 2 days, ..., week, ... 2 weeks old metadata
 
 ## Long-term plan
