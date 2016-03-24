@@ -10,7 +10,7 @@ Goal of this project is to enable delta metadata downloads for DNF/PackageKit us
 
 ### Client side (proof of concept)
 * create passive DNF plugin that will
-  * run zsync from client on metadata on server
+  * run zsync from client on metadata form our server
   * disable normal fetching of metadata in DNF
 
 ## Long-term plan
