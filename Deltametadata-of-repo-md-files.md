@@ -1,4 +1,4 @@
-Goal of this project is to enable delta metadata downloads for DNF/PackageKit users. I.e. to not download whole new metadata files with each change. [Zsync tool](http://zsync.moria.org.uk/) was identified as a stable tool used in production (Ubuntu images). Metadata files on server will contain generated checksums of the files (.zsync files). Client will download just differences of metadata he has on the system (no matter how old they are) and the up-to-data files on the server. This change would be forward compatible for current Fedora users. Zsync could be used on any file so it could theoretically load .solv files from libsolv.
+Goal of this project is to enable delta metadata downloads for DNF/PackageKit users. I.e. to not download whole new metadata files with each change. [Zsync tool](http://zsync.moria.org.uk/) was identified as a stable tool used in production (Ubuntu images). Metadata files on server will contain generated checksums of the files (.zsync files). Client will download just differences of metadata he has on the system (no matter how old they are) and the up-to-data files on the server. This change would be forward compatible for current Fedora users. Zsync could be used on any file so it could theoretically generate .zsync files for .solv files from libsolv.
 
 ## Short-term plan
 
@@ -12,6 +12,9 @@ Goal of this project is to enable delta metadata downloads for DNF/PackageKit us
 * create passive DNF plugin that will
   * run zsync from client on metadata from our server
   * disable normal fetching of metadata in DNF
+
+### Reasearch
+* figure out how much bandwidth will be saved on client with day, 2 days, ..., week, ... 2 weeks old metadata
 
 ## Long-term plan
 
