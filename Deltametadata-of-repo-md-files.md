@@ -24,7 +24,7 @@ Goal of this project is to enable delta metadata downloads for DNF/PackageKit us
 * separate zsync to library and client interface
 * design zsync library API so it could be used from librepo and createrepo_c
 * get rid of [zlib bundling](https://fedorahosted.org/fesco/ticket/134)
-  (optinal, we can bundle it or include version from rsync)
+  (optional, we can bundle it or include version from rsync)
 
 ### Server side
 * it should be supported on Fedora infrastructure
