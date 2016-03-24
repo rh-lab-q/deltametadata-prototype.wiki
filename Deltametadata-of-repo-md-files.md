@@ -1,4 +1,4 @@
-Goal of this project is to enable delta metadata downloads for DNF/PackageKit users. I.e. to not download whole new metadata files with each change. [Zsync tool](http://zsync.moria.org.uk/) were identified as a stable tool used in production (Ubuntu images). Metadata files on server will contain generated checksums of the files (.zsync files). Client will download just differences of metadata he has on the system (no matter how old they are) and the up-to-data files on the server.
+Goal of this project is to enable delta metadata downloads for DNF/PackageKit users. I.e. to not download whole new metadata files with each change. [Zsync tool](http://zsync.moria.org.uk/) was identified as a stable tool used in production (Ubuntu images). Metadata files on server will contain generated checksums of the files (.zsync files). Client will download just differences of metadata he has on the system (no matter how old they are) and the up-to-data files on the server. This change would be forward compatible for current Fedora users. Zsync could be used on any file so it could theoretically load .solv files from libsolv.
 
 ## Short-term plan
 
@@ -10,7 +10,7 @@ Goal of this project is to enable delta metadata downloads for DNF/PackageKit us
 
 ### Client side (proof of concept)
 * create passive DNF plugin that will
-  * run zsync from client on metadata form our server
+  * run zsync from client on metadata from our server
   * disable normal fetching of metadata in DNF
 
 ## Long-term plan
@@ -26,7 +26,7 @@ Goal of this project is to enable delta metadata downloads for DNF/PackageKit us
 * it should be supported on Fedora infrastructure
   * createrepo_c should be used for generating of metadata
   * changes in createrepo_c
-    * use by default gzip --rsyncable conversion
+    * use by default gzip `--rsyncable` conversion
     * it should use zsync library to generate the .zsync files when `--zsync` option is set
 
 ### Client side
